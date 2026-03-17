@@ -1,0 +1,35 @@
+﻿# Python
+docSearchVenv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+ENV/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Node
+node_modules/
+my-app/node_modules/
+my-app/build/
+my-app/dist/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS files
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Project specific
+*.log
+*.bak
+.env

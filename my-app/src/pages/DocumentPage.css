@@ -1,0 +1,147 @@
+.document-page {
+  background: #f3f4f6;
+  min-height: 100vh;
+}
+
+/* HEADER */
+
+.doc-header {
+
+  background: white;
+  padding: 24px 40px;
+  border-bottom: 1px solid #e5e7eb;
+
+}
+
+.back-button {
+
+  background: none;
+  border: none;
+  font-size: 14px;
+  color: #4b5563;
+  cursor: pointer;
+  margin-bottom: 12px;
+
+}
+
+.doc-title {
+
+  font-size: 28px;
+  font-weight: 600;
+  margin: 0 0 12px;
+
+}
+
+.doc-meta {
+
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  font-size: 14px;
+  color: #6b7280;
+
+}
+
+.doc-tag {
+
+  background: #dbeafe;
+  color: #1e40af;
+  padding: 4px 10px;
+  border-radius: 10px;
+  font-size: 12px;
+
+}
+
+
+/* LAYOUT */
+
+.doc-layout {
+
+  display: grid;
+  grid-template-columns: 1fr 300px;
+  gap: 24px;
+
+  padding: 24px 40px;
+
+}
+
+
+/* PDF AREA */
+
+.doc-content {
+
+  background: white;
+  border-radius: 12px;
+  padding: 16px;
+
+}
+
+
+/* SIDEBAR */
+
+.doc-sidebar {
+
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+
+}
+
+.sidebar-block {
+
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+
+}
+
+.sidebar-block h3 {
+
+  margin: 0 0 12px;
+  font-size: 16px;
+
+}
+
+.download-button {
+
+  width: 100%;
+  padding: 12px;
+
+  background: #2563eb;
+  color: white;
+
+  border: none;
+  border-radius: 8px;
+
+  cursor: pointer;
+  font-weight: 500;
+
+}
+
+.download-button:hover {
+
+  background: #1d4ed8;
+
+}
+
+.related-list {
+
+  list-style: none;
+  padding: 0;
+  margin: 0;
+
+}
+
+.related-list li {
+
+  padding: 6px 0;
+  color: #2563eb;
+  cursor: pointer;
+
+}
+
+.related-list li:hover {
+
+  text-decoration: underline;
+
+}

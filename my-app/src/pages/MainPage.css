@@ -1,0 +1,102 @@
+.content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 80px;
+  width: 100vw;
+  box-sizing: border-box;
+}
+
+.title {
+  font-size: 48px; /* Увеличено с 36px */
+  font-weight: 600;
+  margin-bottom: 40px; /* Увеличено с 32px */
+  text-align: center;
+}
+
+.search-block {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.search-wrapper {
+  position: relative;
+  margin-bottom: 24px; /* Увеличено с 20px */
+  width: 100%;
+  min-height: 68px; /* Увеличено с 58px */
+  transition: height 0.2s ease;
+  max-width: 900px;
+}
+
+.search-icon {
+  position: absolute;
+  top: 24px; /* Увеличено с 20px */
+  left: 24px; /* Увеличено с 20px */
+  transform: translateY(-50%);
+  color: #9ca3af;
+  z-index: 2;
+  font-size: 20px; /* Увеличен размер иконки */
+}
+
+.search-input {
+  width: 100%;
+  padding: 20px 24px 20px 60px; /* Увеличено padding */
+  border-radius: 16px; /* Увеличено с 12px */
+  border: 1px solid #d1d5db;
+  font-size: 18px; /* Увеличено с 16px */
+  line-height: 1.6;
+  resize: none;
+  overflow-y: auto;
+  min-height: 66px; /* Увеличено с 56px */
+  max-height: 300px; /* Увеличено с 200px */
+  box-sizing: border-box;
+  font-family: inherit;
+  transition: border-color 0.2s ease;
+}
+
+.search-input::placeholder {
+  color: #9ca3af;
+  font-size: 18px; /* Увеличен размер placeholder */
+}
+
+.search-input:focus {
+  outline: none;
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.15); /* Усилена тень */
+}
+
+.filters {
+  display: flex;
+  justify-content: center;
+  gap: 16px; /* Увеличено с 12px */
+
+  width: 100%;
+
+}
+
+.filter {
+  padding: 10px 24px; /* Увеличено padding */
+  border-radius: 10px; /* Увеличено с 8px */
+  border: 1px solid #d1d5db;
+  background: #ffffff;
+  font-size: 16px; /* Увеличено с 14px */
+  color: #4b5563;
+  cursor: pointer;
+  transition: all 0.2s ease;
+
+}
+
+.filter:hover {
+  background: #f9fafb;
+}
+
+.filter.active {
+  border-color: #3b82f6;
+  background: #eff6ff;
+  color: #3b82f6;
+  font-weight: 500;
+}
